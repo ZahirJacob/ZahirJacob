@@ -24,6 +24,12 @@ Professional internship of my degree. I gathered requirements with the partners,
 **[multi-source-rag-assistant](https://github.com/ZahirJacob/multi-source-rag-assistant)** · NLP
 A conversational assistant that answers questions over three heterogeneous sources — documents, tabular data and a knowledge graph — using hybrid retrieval (semantic + BM25 + cross-encoder re-ranking), a local LLM that writes JSON filters and Cypher queries, conversational memory and a ReAct agent with tools. Runs entirely on local models; the adopted local-LLM intent classifier reached 0.96 macro F1 on the project test set.
 
+**[face-recognition-api](https://github.com/ZahirJacob/face-recognition-api)** · Computer vision
+Face detection (SCRFD), alignment and ArcFace embeddings behind an asynchronous FastAPI service with pgvector and Docker, built with a classmate. We calibrated the unknown-rejection threshold on validation so that at most 1% of unknown people get a name: on 150 unseen people it recognizes 99.7% of the registered ones and rejects 99.2% of the unknowns. We also trained a custom CNN from scratch as a baseline and analyzed the errors of both models.
+
+**[dog-breed-recognition-api](https://github.com/ZahirJacob/dog-breed-recognition-api)** · Computer vision
+Dog detection with YOLO11, breed classification among 70 breeds and similarity search with pgvector, built with a classmate. A frozen ResNet18 reaches 95.4% test accuracy against 88.0% for our own CNN. On our own set of real-world photos accuracy drops to 62%, and cropping the dog with YOLO first lifts it to 70%. We also found and removed a 9% leakage between splits of the public dataset with perceptual hashing.
+
 **[repuestos-radar](https://github.com/ZahirJacob/repuestos-radar)** · Data engineering
 Price-intelligence platform built for a real client, a phone-repair shop in Rosario. A daily GitHub Actions job collects prices of spare parts and used phones from 8 vetted reseller storefronts under a documented courtesy policy (robots.txt, honest user-agent, backoff), stores them as a Postgres price history and serves a Streamlit dashboard with current prices, history and repair margins. The client manages the watchlist without touching code; CI runs on every change.
 
@@ -49,7 +55,7 @@ Final semester. Relevant areas: Machine Learning, Data Mining, Databases, Busine
 
 **Machine learning**
 
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white&style=flat) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white&style=flat) ![Keras](https://img.shields.io/badge/Keras-D00000?logo=keras&logoColor=white&style=flat) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white&style=flat) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white&style=flat) ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white&style=flat) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white&style=flat) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white&style=flat)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white&style=flat) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white&style=flat) ![Keras](https://img.shields.io/badge/Keras-D00000?logo=keras&logoColor=white&style=flat) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white&style=flat) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white&style=flat) ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white&style=flat) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white&style=flat) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white&style=flat) ![YOLO](https://img.shields.io/badge/YOLO-111F68?logo=ultralytics&logoColor=white&style=flat)
 
 **NLP and LLM apps**
 
@@ -61,7 +67,7 @@ Final semester. Relevant areas: Machine Learning, Data Mining, Databases, Busine
 
 **Web and backend**
 
-![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white&style=flat) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white&style=flat) ![Google APIs](https://img.shields.io/badge/Google_APIs-4285F4?logo=google&logoColor=white&style=flat) ![Render](https://img.shields.io/badge/Render-46E3B7?logo=render&logoColor=black&style=flat)
+![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white&style=flat) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white&style=flat) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white&style=flat) ![Google APIs](https://img.shields.io/badge/Google_APIs-4285F4?logo=google&logoColor=white&style=flat) ![Render](https://img.shields.io/badge/Render-46E3B7?logo=render&logoColor=black&style=flat)
 
 **AI-assisted development**
 
