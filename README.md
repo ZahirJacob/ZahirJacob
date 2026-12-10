@@ -1,10 +1,23 @@
 # Hi! I'm Zahir Jacob
 
-AI and Data Science student at the **Tecnicatura Universitaria en Inteligencia Artificial**, Universidad Nacional de Rosario (UNR), Argentina. I build machine learning and NLP systems end to end: from data exploration and model selection to reproducible inference and deployment.
+AI and Data Science student at the **Tecnicatura Universitaria en Inteligencia Artificial**, Universidad Nacional de Rosario (UNR), Argentina, and software development intern. I build machine learning and NLP systems end to end, from data exploration and model selection to reproducible inference and deployment, and I ship production web apps with Django and PostgreSQL.
 
 Relocating to **Copenhagen, Denmark** in 2027 (EU citizen). Open to machine learning, computer vision and data roles.
 
 [📄 Resume (PDF)](./Zahir_Jacob_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/zahir-jacob/) · [zahirjacob81@gmail.com](mailto:zahirjacob81@gmail.com)
+
+## Experience
+
+**Software Development Intern** · Estudio LESA, accounting firm with 200+ clients · Rosario, hybrid · Oct 2026 – present
+Professional internship of my degree. I gathered requirements with the partners, then designed, built and shipped an internal deadline and task management system that replaced a paid tool. It runs in production with 7 users and 177 clients.
+
+- **Tax-deadline engine:** deterministic parsers for the national, provincial and municipal tax calendars (PDF and XLS), holidays per jurisdiction from a public API, and a daily scheduled job that creates each client's tasks from their tax profile.
+- **Data migration:** spreadsheet import with preview and validation (tax ID check digit); migrated 177 clients and about 680 obligations from the previous system. PDF parsing of tax returns proposes period, amount and result for human confirmation.
+- **Google Workspace integration over OAuth:** client emails from each partner's mailbox (Gmail API) and daily Google Drive backups with 30-day retention. Also role-based permissions, a full audit log and iCal feeds.
+- **AI-assisted development:** I led Claude Code agent teams, with one unit of work per git branch and worktree, test-driven development and automated code review before each pull request. I wrote the specs, reviewed all 24 PRs and approved every merge to production.
+- **Security with sensitive data:** tax credentials and secrets never pass through the AI, no client data in the repository, secrets in environment variables.
+
+900+ automated tests · Python, Django 5.2, PostgreSQL 16, Docker, uv, pytest, Render · The code is private.
 
 ## Featured projects
 
@@ -45,6 +58,14 @@ Final semester. Relevant areas: Machine Learning, Data Mining, Databases, Busine
 **Data engineering and BI**
 
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=flat) ![SSIS](https://img.shields.io/badge/SSIS-0078D4?style=flat) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logoColor=black)
+
+**Web and backend**
+
+![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white&style=flat) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white&style=flat) ![Google APIs](https://img.shields.io/badge/Google_APIs-4285F4?logo=google&logoColor=white&style=flat) ![Render](https://img.shields.io/badge/Render-46E3B7?logo=render&logoColor=black&style=flat)
+
+**AI-assisted development**
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?logo=claude&logoColor=white&style=flat) ![MCP](https://img.shields.io/badge/MCP-000000?style=flat)
 
 **Tools**
 
