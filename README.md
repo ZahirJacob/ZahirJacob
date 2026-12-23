@@ -1,6 +1,6 @@
 # Hi! I'm Zahir Jacob
 
-AI and Data Science student at the **Tecnicatura Universitaria en Inteligencia Artificial**, Universidad Nacional de Rosario (UNR), Argentina, and software development intern. I build machine learning and NLP systems end to end, from data exploration and model selection to reproducible inference and deployment, and I ship production web apps with Django and PostgreSQL.
+AI and Data Science student at the **Tecnicatura Universitaria en Inteligencia Artificial**, Universidad Nacional de Rosario (UNR), Argentina, graduating in early 2027. I build machine learning and NLP systems end to end, from data exploration and model selection to reproducible inference and deployment, and I ship production web apps with Django and PostgreSQL.
 
 Relocating to **Copenhagen, Denmark** in 2027 (EU citizen). Open to machine learning, computer vision and data roles.
 
@@ -8,16 +8,17 @@ Relocating to **Copenhagen, Denmark** in 2027 (EU citizen). Open to machine lear
 
 ## Experience
 
-**Software Development Intern** · Estudio LESA, accounting firm with 200+ clients · Rosario, hybrid · Oct 2026 – present
-Professional internship of my degree. I gathered requirements with the partners, then designed, built and shipped an internal deadline and task management system that replaced a paid tool. It runs in production with 7 users and 177 clients.
+**Software Development Intern** · Estudio LESA, accounting firm with 200+ clients · Rosario, hybrid · Oct – Dec 2026
+Professional internship of my degree. I gathered requirements with the partners, then designed, built and shipped an internal deadline and task management system that replaced a paid tool. It runs in production with 7 users and 172 clients.
 
 - **Tax-deadline engine:** deterministic parsers for the national, provincial and municipal tax calendars (PDF and XLS), holidays per jurisdiction from a public API, and a daily scheduled job that creates each client's tasks from their tax profile.
-- **Data migration:** spreadsheet import with preview and validation (tax ID check digit). I migrated 177 clients and about 680 obligations from the previous system. PDF parsing of tax returns proposes period, amount and result for human confirmation.
-- **Google Workspace integration over OAuth:** client emails from each partner's mailbox (Gmail API) and daily Google Drive backups with 30-day retention. Also role-based permissions, a full audit log and iCal feeds.
-- **AI-assisted development:** I led Claude Code agent teams, with one unit of work per git branch and worktree, test-driven development and automated code review before each pull request. I wrote the specs, reviewed all 24 PRs and approved every merge to production.
+- **Data migration:** spreadsheet import with preview and validation (tax ID check digit). I migrated 172 clients and more than 900 obligations from the previous system. PDF parsing of tax returns proposes period, amount and result for human confirmation.
+- **Google Workspace integration over OAuth:** client emails with attachments from each partner's mailbox (Gmail API), a Google Drive folder linked to every client, and daily Drive backups with 30-day retention. Also role-based permissions, a full audit log and iCal feeds.
+- **AI-assisted development:** I led Claude Code agent teams, with one unit of work per git branch and worktree, test-driven development and automated code review before each pull request. I wrote the specs, reviewed all 67 PRs and approved every merge to production.
+- **Adoption:** I wrote the user manual and ran a training for the partners on using AI tools in their daily work.
 - **Security with sensitive data:** tax credentials and secrets never pass through the AI, no client data in the repository, secrets in environment variables.
 
-900+ automated tests · Python, Django 5.2, PostgreSQL 16, Docker, uv, pytest, Render · The code is private.
+1,800+ automated tests · Python, Django 5.2, PostgreSQL 16, Docker, uv, pytest, Render · The code is private.
 
 ## Featured projects
 
@@ -44,7 +45,7 @@ Website for a phone-repair business in Rosario, built and delivered for a real c
 
 ## Education
 
-**University Technical Degree in Artificial Intelligence** · FCEIA, Universidad Nacional de Rosario (UNR) · 2023 – present
+**University Technical Degree in Artificial Intelligence** · FCEIA, Universidad Nacional de Rosario (UNR) · 2023 – early 2027 (expected)
 Final semester. Relevant areas: Machine Learning, Data Mining, Databases, Business Intelligence, Computer Vision and NLP.
 
 ## Languages and tools
