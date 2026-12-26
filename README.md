@@ -1,8 +1,8 @@
 # Hi! I'm Zahir Jacob
 
-AI and Data Science student at the **Tecnicatura Universitaria en Inteligencia Artificial**, Universidad Nacional de Rosario (UNR), Argentina, graduating in early 2027. I build machine learning and NLP systems end to end, from data exploration and model selection to reproducible inference and deployment, and I ship production web apps with Django and PostgreSQL.
+AI graduate of the **Tecnicatura Universitaria en Inteligencia Artificial**, Universidad Nacional de Rosario (UNR), Argentina (December 2026, diploma in process). I build deep learning, computer vision and NLP systems end to end, from data exploration and training to reproducible inference and deployment, and I ship production web apps with Django and PostgreSQL.
 
-Relocating to **Copenhagen, Denmark** in 2027 (EU citizen). Open to machine learning, computer vision and data roles.
+Relocating to **Copenhagen, Denmark** around April 2027 (EU citizen). Open to machine learning, computer vision and data roles.
 
 [📄 Resume (PDF)](./Zahir_Jacob_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/zahir-jacob/) · [zahirjacob81@gmail.com](mailto:zahirjacob81@gmail.com)
 
@@ -29,7 +29,7 @@ A conversational assistant that answers questions over three heterogeneous sourc
 Face detection (SCRFD), alignment and ArcFace embeddings behind an asynchronous FastAPI service with pgvector and Docker, built with a classmate. We calibrated the unknown-rejection threshold on validation so that at most 1% of unknown people get a name: on 150 unseen people it recognizes 99.7% of the registered ones and rejects 99.2% of the unknowns. We also trained a custom CNN from scratch as a baseline and analyzed the errors of both models.
 
 **[dog-breed-recognition-api](https://github.com/ZahirJacob/dog-breed-recognition-api)** · Computer vision
-Dog detection with YOLO11, breed classification among 70 breeds and similarity search with pgvector, built with a classmate. A frozen ResNet18 reaches 95.4% test accuracy against 88.0% for our own CNN. On our own set of real-world photos accuracy drops to 62%, and cropping the dog with YOLO first lifts it to 70%. We also found and removed a 9% leakage between splits of the public dataset with perceptual hashing.
+Dog detection with YOLO11, breed classification among 70 breeds and similarity search with pgvector, built with a classmate. We compared transfer learning (frozen ResNet18) and full fine-tuning, both at 95.4% test accuracy, against 88.0% for our own CNN. On our own set of real-world photos the frozen network, the one the app uses, drops to 62% (44% for the fine-tuned one), and cropping the dog with YOLO first lifts it to 70%. We also found and removed a 9% leakage between splits of the public dataset with perceptual hashing.
 
 **[repuestos-radar](https://github.com/ZahirJacob/repuestos-radar)** · Data engineering
 Price-intelligence platform built for a real client, a phone-repair shop in Rosario. A daily GitHub Actions job collects prices of spare parts and used phones from 8 vetted reseller storefronts under a documented courtesy policy (robots.txt, honest user-agent, backoff), stores them as a Postgres price history and serves a Streamlit dashboard with current prices, history and repair margins. The client manages the watchlist without touching code, and CI runs on every change.
@@ -45,8 +45,8 @@ Website for a phone-repair business in Rosario, built and delivered for a real c
 
 ## Education
 
-**University Technical Degree in Artificial Intelligence** · FCEIA, Universidad Nacional de Rosario (UNR) · 2023 – early 2027 (expected)
-Final semester. Relevant areas: Machine Learning, Data Mining, Databases, Business Intelligence, Computer Vision and NLP.
+**University Technical Degree in Artificial Intelligence** · FCEIA, Universidad Nacional de Rosario (UNR) · 2023 – December 2026 (diploma in process)
+Relevant areas: Machine Learning, Deep Learning, Data Mining, Databases, Business Intelligence, Computer Vision and NLP.
 
 ## Languages and tools
 
@@ -54,7 +54,7 @@ Final semester. Relevant areas: Machine Learning, Data Mining, Databases, Busine
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=flat) ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=sqlite&logoColor=white&style=flat) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=white&style=flat) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white&style=flat) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white&style=flat)
 
-**Machine learning**
+**Machine learning and deep learning**
 
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white&style=flat) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white&style=flat) ![Keras](https://img.shields.io/badge/Keras-D00000?logo=keras&logoColor=white&style=flat) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white&style=flat) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white&style=flat) ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white&style=flat) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white&style=flat) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white&style=flat) ![YOLO](https://img.shields.io/badge/YOLO-111F68?logo=ultralytics&logoColor=white&style=flat)
 
